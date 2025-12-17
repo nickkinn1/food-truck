@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #056442;
+}
+
+header{
+    background-color: #387F53;
+    text-align: center;
+    font-size: 2rem;
+    padding: .5rem;
+}
+
+h1{
+    font-family: "loslana-niu-pro", sans-serif;
+    font-weight: 700;
+}
+
+h2{
+    text-align: center;
+    font-family: "loslana-niu-pro", sans-serif;
+    font-weight: 400;
+    font-size: 1.8rem;
+}
+
+#menu-section{
+    margin-top: 2rem;
+
+    .menu-card{ 
+        width: fit-content;
+        margin: 2rem auto 0rem auto;
+        background-color: #F7CC16;
+        padding: 3rem;
+        border-radius: 8px;
+
+        img{
+            width: 30rem;     
+            border-radius: 5px;
+        }
+
+        .menu-title{
+            font-family: "loslana-niu-pro", sans-serif;
+            font-weight: 700;
+        }
+
+        .menu-desc{
+
+        }
+
+        .menu-price{
+
+        }
+    }
+}
+
+#events-section{
+    margin: 3rem 0rem 5rem 0rem;
+
+    .event-card{
+        width: fit-content;
+        margin: 2rem auto 0rem auto;
+        background-color: #F7CC16;
+        padding: 3rem;
+        border-radius: 8px;
+        cursor: pointer;
+
+        .event-title{
+            font-family: "loslana-niu-pro", sans-serif;
+            font-weight: 700;
+        }
+
+        .event-loc{
+
+        }
+
+        .event-date{
+
+        }
+
+        .event-time{
+
+        }
+    }
+}
+
+#admin-section{
+    margin-top: 1rem;
+    font-family: "loslana-niu-pro", sans-serif;
+
+    form{
+        background-color: #387F53;
+        width: fit-content;
+        padding: 2rem;
+        border-radius: 5px;
+        margin: .2rem auto 1rem auto;
+
+        div{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: .5rem;
+
+            input{
+                width: 20rem;
+                padding: .5rem;
+                /* background-color: #056442; */
+                /* border: black solid 2px; */
+                border: none;
+                border-radius: 3px;
+                font-family: "loslana-niu-pro", sans-serif;
+            }
+        }
+
+        button{
+            width: 100%;
+            padding: .5rem;
+            text-transform: uppercase;
+            background-color: #021132;
+            color: rgb(232, 232, 232);
+            font-weight: bold;
+            border: none;
+            border-radius: 3px;
+            margin-top: .5rem;
+            cursor: pointer;
+        }
+    }
+}
+
+

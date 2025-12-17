@@ -1,0 +1,99 @@
+### Variables
+@url = http://localhost:3000/api/v1
+
+
+### All Menu Items
+GET {{url}}/menu
+
+
+### Menu Items by ID
+GET {{url}}/menu/693c6628b45eeb43eb5153d5
+
+
+### All Events
+GET {{url}}/events
+
+
+### Events by ID
+GET {{url}}/events/693c66ed6988babaa9d97f99
+
+
+### Add New Menu Items
+POST {{url}}/menu
+Content-Type: application/json
+
+{
+    "menuItems": [
+        {
+            "name": "Carne Asada Taco",
+            "description": "Grilled steak with cilantro, onion, and lime on a corn tortilla.",
+            "price": 3.5,
+            "url": "http://localhost:3000/images/menu/carne.png"
+        },
+        {
+            "name": "Chicken Taco",
+            "description": "Marinated chicken with fresh pico de gallo.",
+            "price": 3.25,
+            "url": "http://localhost:3000/images/menu/chicken.png"
+        },
+        {
+            "name": "Al Pastor Taco",
+            "description": "Slow-roasted pork with pineapple and onion.",
+            "price": 3.75,
+            "url": "http://localhost:3000/images/menu/pastor.png"
+        },
+        {
+            "name": "Chips & Salsa",
+            "description": "House-made tortilla chips with fresh salsa.",
+            "price": 2.5,
+            "url": "http://localhost:3000/images/menu/chips.png"
+        },
+        {
+            "name": "Mexican Soda",
+            "description": "Assorted flavors of traditional Mexican soda.",
+            "price": 2.0,
+            "url": "http://localhost:3000/images/menu/soda.png"
+        }
+    ]
+}
+
+
+### Add new events 
+POST {{url}}/events
+Content-Type: application/json
+
+{
+    "events": [
+    {
+      "name": "Downtown Lunch Rally",
+      "location": "Main Street Plaza, Appleton, WI",
+      "date": "2025-06-14",
+      "time": "11:00 AM - 2:00 PM"
+    },
+    {
+      "name": "Friday Night Food Fest",
+      "location": "Riverside Park, Neenah, WI",
+      "date": "2025-06-21",
+      "time": "5:00 PM - 9:00 PM"
+    },
+    {
+      "name": "Farmers Market Saturday",
+      "location": "City Center Market, Oshkosh, WI",
+      "date": "2025-06-29",
+      "time": "9:00 AM - 1:00 PM"
+    },
+    {
+      "name": "Summer Concert Series",
+      "location": "Jones Park Amphitheater, Kaukauna, WI",
+      "date": "2025-07-10",
+      "time": "6:00 PM - 9:30 PM"
+    },
+    {
+      "name": "Community Block Party",
+      "location": "Lincoln Park, Menasha, WI",
+      "date": "2025-07-20",
+      "time": "3:00 PM - 8:00 PM"
+    }
+  ]
+}
+        

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Taco Co.</title>
+    <link rel="stylesheet" href="https://use.typekit.net/mko0onw.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/scripts/admin.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Street Taco Co.</h1>
+    </header>
+
+    <section id="admin-section">
+        <h2>Menu Item</h2>
+        <form id="menuForm">
+            <div>
+                <label for="menuName">Name</label>
+                <input id="menuName" name="name" type="text">
+            </div>
+            <div>
+                <label for="menuDescription">Description</label>
+                <input id="menuDescription" name="description" type="text">
+            </div>
+            <div>
+                <label for="menuPrice">Price</label>
+                <input id="menuPrice" name="price" type="number" step="any">
+            </div>
+            <div>
+                <label for="menuUrl">Image URL</label>
+                <input id="menuUrl" name="url" type="text">
+            </div>
+            <button id="menuSubmit" type="submit">Add</button>
+        </form>
+
+        <h2>Event</h2>
+        <form id="eventForm">
+            <div>
+                <label for="eventName">Name</label>
+                <input id="eventName" name="name" type="text">
+            </div>
+            <div>
+                <label for="eventLocation">Location</label>
+                <input id="eventLocation" name="Location" type="text">
+            </div>
+            <div>
+                <label for="eventDate">Date</label>
+                <input id="eventDate" name="date" type="text">
+            </div>
+            <div>
+                <label for="eventTime">Time</label>
+                <input id="eventTime" name="time" type="text">
+            </div>
+            <button id="eventSubmit" type="submit">Add</button>
+        </form>
+    </section>
+</body>
+</html>
