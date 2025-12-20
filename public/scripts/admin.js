@@ -35,7 +35,7 @@ function checkInputs(container) {
             const res = await fetch("/api/v1/menu", {
                 method: "POST",
                 headers: {
-                    'Content-Type': 'application/json' // *HEADER* indicates the body format
+                    'Content-Type': 'application/json'
                 },
                 body: JSON.stringify(data) 
             })
@@ -70,7 +70,7 @@ function checkInputs(container) {
             const res = await fetch("/api/v1/events", {
                 method: "POST",
                 headers: {
-                    'Content-Type': 'application/json' // *HEADER* indicates the body format
+                    'Content-Type': 'application/json' 
                 },
                 body: JSON.stringify(data) 
             })
